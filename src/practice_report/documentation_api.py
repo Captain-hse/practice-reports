@@ -5,7 +5,7 @@ def calculate_discount(price: float, percentage: float) -> float:
     """Calculate a price after a percentage discount.
 
     :param price: Original price; must be non-negative.
-    :param percentage: Discount percentage in the inclusive range 0–100.
+    :param percentage: Discount percentage in the inclusive range 0-100.
     :returns: The price after applying the discount.
     :raises TypeError: If either argument is not numeric.
     :raises ValueError: If the price or percentage is outside its valid range.
